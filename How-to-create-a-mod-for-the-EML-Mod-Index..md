@@ -1,5 +1,3 @@
-# How to create a mod for the EML Mod Index.
-
 EML Mods are automatically installed without user intervention due to all of our mods sharing the same general file structure / metadata, you can generate a mod template with the correct file structure and metadata by using our built-in generator.
 
 **This document won't go into how to actually mod the game, just how to upload a mod to our index. You'll have to look elsewhere for a proper modding tutorial.**
